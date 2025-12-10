@@ -1,0 +1,91 @@
+/* Background gradient */
+.home-container {
+  height: 100vh;
+  width: 1350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #000000, #0b0b0b);
+  animation: fadeIn 1.2s ease-in-out;
+  padding: 20px;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Card Box */
+.content-box {
+  background: rgba(16, 5, 5, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 35px 45px;
+  border-radius: 15px;
+  box-shadow: 0px 10px 25px rgba(218, 8, 8, 0.2);
+  color: white;
+  text-align: center;
+  animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Headings */
+.title {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: white;
+}
+
+.subtitle {
+  margin-top: 20px;
+  font-size: 1.25rem;
+  text-decoration: underline;
+}
+
+.teacher {
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+/* List */
+.member-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.member-list li {
+  margin: 5px 0;
+}
+
+/* Buttons */
+.btn-group {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.main-btn {
+  background: white;
+  color: #2575fc;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.main-btn:hover {
+  background: #e9e9e9;
+  transform: translateY(-3px);
+  box-shadow: 0px 5px 12px rgba(255, 255, 255, 0.4);
+}
